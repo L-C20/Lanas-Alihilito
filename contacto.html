@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lanas Alihilito | Contacto</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar" aria-label="Menu principal">
+      <a class="brand" href="index.html">
+        <img src="assets/images/logolanas.png" alt="Logo de Lanas Alihilito">
+        <span>Lanas Alihilito</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <ul class="menu" id="main-menu">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="catalogo.html">Catalogo</a></li>
+        <li><a href="combos.html">Combos</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="page-heading">
+      <p class="eyebrow">Contacto</p>
+      <h1>Contanos que queres tejer</h1>
+      <p>Escribinos tu idea y te ayudamos a elegir lana, cantidad y colores.</p>
+    </section>
+
+    <section class="contact-layout">
+      <form class="contact-form" id="contact-form">
+        <label for="name">Nombre</label>
+        <input id="name" name="name" type="text" placeholder="Tu nombre" required>
+
+        <label for="topic">Consulta</label>
+        <select id="topic" name="topic" required>
+          <option value="">Elegir una opcion</option>
+          <option value="catalogo">Catalogo</option>
+          <option value="combos">Combos</option>
+          <option value="pedido">Pedido personalizado</option>
+        </select>
+
+        <label for="message">Mensaje</label>
+        <textarea id="message" name="message" rows="5" placeholder="Quiero consultar por..." required></textarea>
+
+        <button class="button primary" type="submit">Enviar consulta por Whatsapp</button>
+        <p class="form-message" id="form-message" role="status"></p>
+      </form>
+
+      <aside class="contact-info">
+        <img src="assets/images/logolanas.png" alt="Logo de Lanas Alihilito">
+        <h2>Tambien podes encontrarnos en Instagram</h2>
+        <p><strong>Teléfono: +54 9 261-6409802</strong></p>
+        <p>Respondemos con una atencion cercana, amable y pensada para tu proyecto.</p>
+      </aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Lanas Alihilito - Gracias por confiar en lo hecho a mano.</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
