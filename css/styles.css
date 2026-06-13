@@ -24,6 +24,7 @@ body {
 img {
   max-width: 100%;
   display: block;
+  border-radius: 5%;
 }
 
 a {
@@ -272,7 +273,7 @@ h2 {
   border: 2px solid rgba(21, 63, 53, 0.14);
 }
 
-.swatch.mint { background: #97dcca; }
+
 .swatch.forest { background: #245c48; }
 .swatch.cream { background: #f7edcf; }
 .swatch.rose { background: #df9fae; }

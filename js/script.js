@@ -1,5 +1,11 @@
 const menuButton = document.querySelector(".menu-toggle");
 const menu = document.querySelector(".menu");
+
+if (menuButton && menu) {
+  menuButton.addEventListener("click", () => {
+    menu.classList.toggle("open");
+  });
+}
 const contactForm = document.querySelector("#contact-form");
 const formMessage = document.querySelector("#form-message");
 
@@ -36,3 +42,25 @@ Mensaje: ${message}
     contactForm.reset();
   });
 }
+// Consultas de combos por WhatsApp
+document.querySelectorAll(".consultar-combo").forEach((boton) => {
+  boton.addEventListener("click", (e) => {
+    e.preventDefault();
+
+    const tarjeta = boton.closest(".combo-card");
+
+    const nombre = tarjeta.querySelector("h2").textContent;
+    const precio = tarjeta.querySelector("strong").textContent;
+
+    const telefono = "5492616180270";
+
+    const mensaje =
+      `Hola Alihilito, quiero consultar por el ${nombre}. ` +
+      `Vi que tiene un valor de ${precio}.`;
+
+    window.open(
+      `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`,
+      "_blank"
+    );
+  });
+});
