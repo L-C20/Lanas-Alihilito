@@ -45,10 +45,22 @@
         <label for="topic">Consulta</label>
         <select id="topic" name="topic" required>
           <option value="">Elegir una opcion</option>
-          <option value="catalogo">Catalogo</option>
+          <option value="catalogo">Catálogo</option>
           <option value="combos">Combos</option>
           <option value="pedido">Pedido personalizado</option>
         </select>
+        
+        <div id="catalogo-options" style="display: none;">
+  <label for="lana">Tipo de lana</label>
+
+  <select id="lana" name="lana">
+    <option value="">Elegir una lana</option>
+    <option value="Chenille">Chenille</option>
+    <option value="Velvet">Velvet</option>
+    <option value="Algodón">Algodón</option>
+    <option value="Acrílica">Acrílica</option>
+  </select>
+</div>
 
         <label for="message">Mensaje</label>
         <textarea id="message" name="message" rows="5" placeholder="Quiero consultar por..." required></textarea>

@@ -22,17 +22,37 @@ if (contactForm && formMessage) {
 
     const name = formData.get("name");
     const topic = formData.get("topic");
+    const lana = formData.get("lana");
     const message = formData.get("message");
 
     const phone = "5492616180270";
 
-    const whatsappMessage = `
-Hola Alihilito, quiero hacer una consulta por Lanas.
+    let whatsappMessage = `
+Hola Alihilito.
 
 Nombre: ${name}
-Consulta: ${topic}
-Mensaje: ${message}
-    `;
+`;
+
+if (topic === "catalogo") {
+  whatsappMessage += `
+Consulta por catálogo
+Lana elegida: ${lana}
+`;
+} else if (topic === "combos") {
+  whatsappMessage += `
+Consulta por combos
+`;
+} else {
+  whatsappMessage += `
+Pedido personalizado
+`;
+}
+
+whatsappMessage += `
+
+Mensaje:
+${message}
+`;
 
     const url = `https://wa.me/${phone}?text=${encodeURIComponent(whatsappMessage)}`;
 
@@ -64,3 +84,16 @@ document.querySelectorAll(".consultar-combo").forEach((boton) => {
     );
   });
 });
+
+const topicSelect = document.getElementById("topic");
+const catalogoOptions = document.getElementById("catalogo-options");
+
+if (topicSelect && catalogoOptions) {
+  topicSelect.addEventListener("change", () => {
+    if (topicSelect.value === "catalogo") {
+      catalogoOptions.style.display = "block";
+    } else {
+      catalogoOptions.style.display = "none";
+    }
+  });
+}
