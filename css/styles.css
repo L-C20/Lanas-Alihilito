@@ -293,11 +293,6 @@ h2 {
   padding-left: 18px;
 }
 
-.combo-card.featured {
-  border: 2px solid var(--green);
-  transform: translateY(-10px);
-}
-
 .contact-layout {
   display: grid;
   grid-template-columns: minmax(0, 1.1fr) minmax(280px, 0.9fr);
