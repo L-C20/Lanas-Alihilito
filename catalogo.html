@@ -23,16 +23,19 @@
       </button>
       <ul class="menu" id="main-menu">
         <li><a href="index.html">Inicio</a></li>
-        <li><a href="catalogo.html" class="active">Catalogo</a></li>
+        <li><a href="catalogo.html" class="active">Catálogo</a></li>
         <li><a href="combos.html">Combos</a></li>
         <li><a href="contacto.html">Contacto</a></li>
       </ul>
+     <a href="carrito.html" class="cart-link">
+  🛒 <span id="cart-count">Mi Carrito</span>
+</a>  
     </nav>
   </header>
 
   <main>
     <section class="page-heading">
-      <p class="eyebrow">Catalogo</p>
+      <p class="eyebrow">Catálogo</p>
       <h1>Lanas para cada proyecto</h1>
       <p>Elegí por textura, grosor y color. Los precios son orientativos y se confirman por mensaje.</p>
     </section>
@@ -42,43 +45,110 @@
          <img src="assets/images/acrilux100gr.png" alt="Lana entreverada">
         <h2>Acrilux 100gr</h2>
         <p>Suave y fresca, ideal para mantitas, bufandas livianas y detalles decorativos.</p>
-        <strong>$2.800</strong>
+        <strong>$6.100</strong>
+      <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="6100">
+    Agregar al carrito
+</button>
+
       </article>
+
 
       <article class="product-card">
         <img src="assets/images/ovillosx340gr.png" alt="3ovillos">
-        <h2>Ovillos por 340gr</h2>
+        <h2>3 ovillos de 40gr</h2>
         <p>Color profundo para prendas, gorros y tejidos con mucha presencia.</p>
-        <strong>$3.100</strong>
+        <strong>$5.500</strong>
+        <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="5500">
+    Agregar al carrito
+</button>
       </article>
       
       <article class="product-card">
         <img src="assets/images/nachitox100lisomatizado.png" alt="nachito">
         <h2>Lana somatizada "Nachito" por 100gr</h2>
-        <p>Un tono calido y facil de combinar para proyectos delicados o estilo clasico.</p>
-        <strong>$2.600</strong>
+        <p>Un tono cálido y facil de combinar para proyectos delicados o estilo clásico.</p>
+        <strong>$$$</strong>
+         <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="6100">
+    Agregar al carrito
+</button>
       </article>
-      
       <article class="product-card">
         <img src="assets/images/hiloperuano.png" alt="peruano">
         <h2>Hilo peruano</h2>
         <p>Liviana, luminosa y combinables con blancos y tonos naturales.</p>
-        <strong>$2.750</strong>
+        <strong>$5.800</strong>
+         <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="5800">
+    Agregar al carrito
+</button>
       </article>
       
       <article class="product-card">
         <img src="assets/images/macrame3amigurumi40gr.png" alt="amigurumis">
         <h2>Hilo macramé "Amigurumis" de 40gr por 3 ovillos</h2>
         <p>Perfecta para accesorios, amigurumis y regalos personalizados.</p>
-        <strong>$2.700</strong>
+        <strong>$4.000</strong>
+         <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="4000">
+    Agregar al carrito
+</button>
       </article>
       
      
       <article class="product-card">
         <img src="assets/images/hilomacrame40gr.png" alt="macrame">
         <h2>Hilo macramé 40gr</h2>
-        <p>Un basico elegante para tejidos de invierno, bolsos y accesorios rusticos.</p>
-        <strong>$2.900</strong>
+        <p>Un básico elegante para tejidos de invierno, bolsos y accesorios rústicos.</p>
+        <strong>$$$</strong>
+         <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="6100">
+    Agregar al carrito
+</button>
       </article>
       
 
@@ -86,42 +156,134 @@
         <img src="assets/images/gio200matizada.png" alt="mundial">
         <h2>Lana "GIO" matizada</h2>
         <p>Teje sueños, crea texturas únicas con la suavidad de esta lana.</p>
-        <strong>$2.900</strong>
+        <strong>$13.000</strong>
+         <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="13000">
+    Agregar al carrito
+</button>
       </article>
 
       <article class="product-card">
         <img src="assets/images/lanabb.png" alt="mundial">
         <h2>Lana Bebé</h2>
-        <p>Hilos de nube, manos de artista. Teje tus sueños con caricia pura.</p>
-        <strong>$2.900</strong>
+        <p>Hilos de nube, manos de artista. Teje tus sueños con caricias.</p>
+        <strong>$$$</strong>
+<div class="acciones-producto">
+    <a
+        href="https://wa.me/5492611234567?text=Hola,%20quiero%20consultar%20por%20la%20Madeja%20Nevilan%20de%20150gr"
+        class="btn btn-primary consultar-producto"
+        target="_blank">
+        Consultar
+    </a>
+</div>
       </article>
 
       <article class="product-card">
         <img src="assets/images/madeja140gr.png" alt="mundial">
-        <h2>Madeja de 140gr</h2>
-        <p>Teje tu istoria con los hilos de la naturaleza, cada punto cuenta y cada hilo inspira.</p>
-        <strong>$2.900</strong>
+        <h2>Madeja "Nevilan" de 150gr</h2>
+        <p>Teje tu historia con los hilos de la naturaleza, cada punto cuenta y cada hilo inspira.</p>
+        <strong>$7.000</strong>
+         <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="7000">
+    Agregar al carrito
+</button>
       </article>
-
-      <article class="product-card">
-        <img src="assets/images/gorrorever.png" alt="mundial">
-        <h2>Gorro Reversible + Vuvuzela</h2>
-        <p></p>
-        <strong>$2.900</strong>
-      </article>
-
       <article class="product-card">
         <img src="assets/images/combomundial.png" alt="mundial">
         <h2>Combo Mundial</h2>
-        <p>Crea prendas únicas y alienta con pasión con nuestro Combo, la suavidad y el rendimiento perfectos en blanco y celeste.</p>
-        <strong>$2.900</strong>
+        <p>Crea prendas únicas y alienta con pasión con nuestro combo, la suavidad y el rendimiento perfectos en blanco y celeste.</p>
+        <strong>$8.900</strong>
+         <div class="acciones-producto">
+        <div class="cantidad">
+      <button class="btn-cantidad" onclick="restarCatalogo(this)">-</button>
+          <span class="contador">1</span>
+      <button class="btn-cantidad" onclick="sumarCatalogo(this)">+</button>
+</div>
+<button
+    class="btn btn-primary agregar-carrito"
+    data-precio="8900">
+    Agregar al carrito
+</button>
       </article>
-
+ <article class="product-card">
+        <img src="assets/images/algodon.png" alt="algodón">
+        <h2>Madeja de Algodón</h2>
+        <p>Consultá precios por privado.</p>
+        <strong>$$$</strong>
+        <a href="#"
+       class="button primary consultar"
+       data-producto="Madeja de Algodón">
+       Consultar  
+    </a>
+         <div class="acciones-producto">
+      </article>
+      <article class="product-card">
+        <img src="assets/images/cashmilon.png" alt="cashmilon">
+        <h2>Madeja de Cashmilon</h2>
+        <p>Consultá precios por privado.</p>
+        <strong>$$$</strong>
+        <a href="#"
+       class="button primary consultar"
+       data-producto="Madeja de Cashmilon">
+       Consultar  
+    </a>
+         <div class="acciones-producto">
+      </article>
+      <article class="product-card">
+        <img src="assets/images/dralonmulti.png" alt="dralon multi">
+        <h2>Madeja de Dralon Multicolor</h2>
+        <p>Consultá precios por privado.</p>
+        <strong>$$$</strong>
+        <a href="#"
+       class="button primary consultar"
+       data-producto="Madeja de Dralon Multicolor">
+       Consultar  
+    </a>
+         <div class="acciones-producto">
+      </article>
+      <article class="product-card">
+        <img src="assets/images/espumon.png" alt="espumon">
+        <h2>Madeja de Espumon</h2>
+        <p>Consultá precios por privado.</p>
+        <strong>$$$</strong>
+        <a href="#"
+       class="button primary consultar"
+       data-producto="Madeja de Espumon">
+       Consultar  
+    </a>
+         <div class="acciones-producto">
+      </article>
+      <article class="product-card">
+        <img src="assets/images/sedificado.png" alt="sedificado">
+        <h2>Madeja de Sedificado</h2>
+        <p>Consultá precios por privado.</p>
+        <strong>$$$</strong>
+        <a href="#"
+       class="button primary consultar"
+       data-producto="Madeja de Sedificado">
+       Consultar  
+    </a>
+         <div class="acciones-producto">
+      </article>
     </section>
   </main>
 
   <footer class="site-footer">
-    <p>Lanas Alihilito - Consultanos por stock y colores disponibles.</p>
+    <p>Lanas Alihilito - Consultános por stock y colores disponibles.</p>
   </footer>
 
   <script src="js/script.js"></script>

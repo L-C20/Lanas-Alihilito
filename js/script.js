@@ -97,3 +97,93 @@ if (topicSelect && catalogoOptions) {
     }
   });
 }
+// =======================
+// CARRITO DE COMPRAS
+// =======================
+
+let carrito = JSON.parse(localStorage.getItem("carrito")) || [];
+
+document.querySelectorAll(".agregar-carrito").forEach(boton => {
+
+    boton.addEventListener("click", () => {
+
+        const tarjeta = boton.closest(".product-card");
+
+        const nombre = tarjeta.querySelector("h2").textContent;
+        const precio = parseFloat(boton.dataset.precio);
+        const imagen = tarjeta.querySelector("img").src;
+        const cantidad = Number(
+            tarjeta.querySelector(".contador").textContent
+        );
+
+        const existente = carrito.find(p => p.nombre === nombre);
+
+        if (existente) {
+
+            existente.cantidad += cantidad;
+
+        } else {
+
+            carrito.push({
+                nombre,
+                precio,
+                imagen,
+                cantidad
+            });
+
+        }
+
+        localStorage.setItem(
+            "carrito",
+            JSON.stringify(carrito)
+        );
+
+        tarjeta.querySelector(".contador").textContent = 1;
+    });
+
+});
+//===========================
+// CONTADOR DEL CATÁLOGO
+//===========================
+
+function sumarCatalogo(boton){
+
+    const contador = boton.parentElement.querySelector(".contador");
+
+    contador.textContent = Number(contador.textContent) + 1;
+
+}
+
+function restarCatalogo(boton){
+
+    const contador = boton.parentElement.querySelector(".contador");
+
+    let cantidad = Number(contador.textContent);
+
+    if(cantidad > 1){
+
+        contador.textContent = cantidad - 1;
+
+    }
+
+}
+const numeroWhatsApp = "5492616409802"; 
+
+document.querySelectorAll(".consultar").forEach(boton => {
+    boton.addEventListener("click", function(e) {
+
+        e.preventDefault();
+
+        const producto = this.dataset.producto;
+
+        const mensaje = encodeURIComponent(
+            `¡Hola! Me interesa el siguiente producto: ${producto}. ¿Podrías brindarme más información?`
+        );
+
+        window.open(
+            `https://wa.me/${numeroWhatsApp}?text=${mensaje}`,
+            "_blank"
+        );
+
+    });
+});
